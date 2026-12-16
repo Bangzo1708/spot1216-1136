@@ -1,0 +1,50 @@
+/* Lantern Harbor page shell: a deep-night backdrop, the game centred,
+   nothing loaded from anywhere but this folder. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background:
+    radial-gradient(1100px 620px at 50% -8%, #27355a 0%, rgba(39, 53, 90, 0) 62%),
+    radial-gradient(900px 540px at 82% 112%, #3a2c50 0%, rgba(58, 44, 80, 0) 60%),
+    #0d1424;
+  font-family: "Segoe UI", Verdana, Geneva, sans-serif;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+#game {
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#game:focus-visible {
+  outline: 3px solid #ffd76e;
+  outline-offset: 4px;
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
